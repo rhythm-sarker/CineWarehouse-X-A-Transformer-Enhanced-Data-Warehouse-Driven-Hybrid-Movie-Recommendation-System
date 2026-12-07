@@ -66,5 +66,3 @@ streamlit run streamlit_app/app.py
 7. Run the ablation experiment.
 8. Add richer TMDB metadata for the final publication experiment.
 9. Compare baselines against the proposed hybrid model.
-
-**Important:** never copy example metrics into a paper. Report only results generated from your exact dataset, split, preprocessing and random seed.
